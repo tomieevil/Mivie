@@ -25,7 +25,7 @@ export const botConfig = {
       {
         name: "Hmm, acabei de assar cupcakes! Quer um?", // required by Discord API, not shown in the client
         state: "Discord.gg/midnightexpresso",     // this is what people actually see
-        type: 0,               // Custom
+        type: 4,               // Custom
       },
     ],
   },
