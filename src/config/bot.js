@@ -23,9 +23,9 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Hmm, acabei de assar cupcakes! Quer um?", // required by Discord API, not shown in the client
+        name: "Olá mestre! o(*￣︶￣*)o", // required by Discord API, not shown in the client
         state: "Discord.gg/midnightexpresso",     // this is what people actually see
-        type: 4,               // Custom
+        type: 0,               // Custom
       },
     ],
   },
