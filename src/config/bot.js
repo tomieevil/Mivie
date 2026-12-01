@@ -61,16 +61,16 @@ export const botConfig = {
   applications: {
     // Default questions shown when someone fills out an application.
     defaultQuestions: [
-      { question: "What is your name?", required: true },
-      { question: "How old are you?", required: true },
-      { question: "Why do you want to join?", required: true },
+      { question: "Qual o seu nome e user do discord?", required: true },
+      { question: "Quantos anos você tem?", required: true },
+      { question: "Por que quer entrar nessa área?", required: true },
     ],
 
     // Embed colors by application status.
     statusColors: {
-      pending: "#FFA500",
-      approved: "#00FF00",
-      denied: "#FF0000",
+      pending: "#ffffff",
+      approved: "#a9ffda",
+      denied: "#ffa9aa",
     },
 
     // How long users must wait before submitting another application (hours).
@@ -93,8 +93,8 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#336699",
-      secondary: "#2F3136",
+      primary: "#ff99d1",
+      secondary: "#adff99",
 
       // Standard status colors for success/error/warning/info messages.
       success: "#57F287",
